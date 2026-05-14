@@ -28,7 +28,7 @@ ${JSON.stringify(gameState)}
 
 Return ONLY JSON:
 {
-  "event": "whisper",
+  "eventName": "whisper",
   "dialogue": "short creepy sentence",
   "intensity": 5
 }
