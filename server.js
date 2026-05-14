@@ -35,8 +35,10 @@ Return JSON only in this format:
   });
 });
 
-app.listen(3000, () => {
-  console.log("Server running on http://localhost:3000");
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log("Running on port " + PORT);
 });
 
 console.log("API key loaded:", !!process.env.OPENAI_API_KEY);
